@@ -1,0 +1,26 @@
+=Overview=
+
+This is where routings are managed.  Routings are a key feature in most ERP systems. They are the sequence of event that components and raw materials go through to become stockable items, containing the details of the Operations, Work Centers, Scrap, and Outside Processing steps. This is a feature that WebERP is currently lacking and would be super nice to have. Properly implemented, Routings (a singular example is sometimes referred to as a ‘router’ or ‘traveler’) provide a richer method for building up the actual costs associated with manufacturing than just assigning a standard cost at the part number level. Routings designate the standard amount of time needed for each operation at each work center. They can be implemented to break up a manufacturing operation into a SETUP stage and a RUN stage. Setup costs would be amortized equally over the batch quantity being produced. The Run costs are the incremental, variable costs associated with producing each item in the batch. The higher the batch/run quantity, the lower the Setup cost per item. Routings also provide a way to reserve work centers for the duration of the operation.
+
+=Requirements=
+
+*Work Operation Management.  Create a list/library of standard operations which may be used across multiple routings.
+** Create new operations
+*** Create/edit operation code/number
+*** Create/edit operation title/description
+*** Create/edit operation details.  This would be the full text notes describing the operation in detail.  The ability to upload and embed pictures would be very nice.
+*** Designate an operation as sequential or concurrent to the operation before or after.
+*** Assign the operation to one or more work center
+*** Designate the operation as belonging to (able to be completed by) one or more department
+*** Enable/Disable status notification (Andon type signal)
+*** Enable/Disable operation result data gathering
+**** Pass/Fail
+**** Results text box
+** Edit/delete Existing operations
+* Router Management
+** Create a router header
+*** Router revision
+*** Active/Obsolete
+*** Approval chain
+*** Approval/Active date history
+** Add/reorder/delete operations
