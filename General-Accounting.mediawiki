@@ -4,10 +4,10 @@ While there are some general accounting features already in webERP, we will need
 * Enumeration and calculation of overhead rates to be used in COGS calculations.
 * Analysis of costing for work orders (open and closed) for use in rolling costs (standard & actual)
 
-=Functional Requirements=
+=Module Requirements=
 
 This module will enable the following:
-
+* Department management (departments will end up being GL accounts)
 * creation of overhead rates
 ** designation of applicable cost pools
 ** designation of how the rate fits in the hierarchy of cost build up
@@ -17,3 +17,4 @@ This module will enable the following:
 * Standard/Actual Costing based on closed work orders
 * Regular periodic cost rolls (probably coinciding with fiscal year end) for all parts/services
 * Ability to run an ad hoc cost roll for a specific part number if needed
+
