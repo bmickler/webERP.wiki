@@ -1,0 +1,16 @@
+=Overview=
+
+This module will formalize the user/employee management functions.  Some of the existing functions found in the current 'Setup' area may need to be moved over here.
+
+=Requirements=
+
+*Employee management
+**Work Role
+**Pay Grade Management
+**Department designation
+**direct/indirect classification
+**Pay Scale Management
+**Organizational hierarchy
+*Relocate system account management over here
+**user logins
+*Labor reporting
