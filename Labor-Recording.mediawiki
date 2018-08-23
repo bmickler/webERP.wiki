@@ -1,0 +1,12 @@
+=Overview=
+
+This will be a new module to allow for labor accumulation and reporting.
+
+=Requirements=
+
+*Employees can track time
+**Log in and out of work
+**Log on and off of work orders
+**Log on and off of various indirect job codes (inspection, lunch, break, vacation, personal time off, jury duty, etc..)
+**Time can be split between two or more work orders at a time (time can be divided between them, i.e., say a worker is working on 3 different work orders on 3 different machines at the same time.  He may setup one machine and begin the production run, move to the next and do the same, and finally move to the third machine.  All the while, monitoring the other two and making intermittent adjustments as needed).
+*Labor reporting by department/employee/part type/part number/work order
