@@ -9,4 +9,6 @@ The plan of attack will be to build functionality by adding the following module
 * Planning
 * Labor Recording
 
-Other functionality may be added after this, but this is more than enough to bite of for now :)
+Other functionality may be added after this, but this is more than enough to bite of for now :).
+
+All of this code shall be compliant with the [webERP coding conventions](http://www.weberp.org/CodingConventions.html).  The intent of this project is to develop code which will be rolled back into the main trunk, we don't intend to go rogue here.  webERP is released under the [GNU Public License 2.0](https://www.gnu.org/licenses/gpl-2.0.html).
