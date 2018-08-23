@@ -1,0 +1,13 @@
+=Overview=
+
+This code will add new functionality to the existing Inventory management tools.  We can already create new inventory items.  Now, you will have the ability to assign a router to a new item during item creation.  The work flow for creating a new product might be as follows:
+
+# Create the router
+## Create any new operations that are unique to this part.  There may already be enough generic operations to select from.
+## Assemble a router by completing the router header, selecting operations, configuring and ordering them.
+# Create the new part header
+## Assign a router (the router we just created)
+
+There will be rudimentary revision control such that a revision of part X can be assigned a revision of router Y.  
+
+=Requirements=
