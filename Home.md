@@ -4,7 +4,7 @@ The plan of attack will be to build functionality by adding the following module
 
 * [General Accounting](https://github.com/bmickler/webERP/wiki/General-Accounting)
 * [Human Resources](https://github.com/bmickler/webERP/wiki/Human-Resources)
-* Routing Management
+* [Routing Management](https://github.com/bmickler/webERP/wiki/Routing-Management)
 * Inventory (will need some modifications to allow for assigning the routings)
 * Planning
 * Labor Recording
