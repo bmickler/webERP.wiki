@@ -1,0 +1,6 @@
+=Overview=
+
+This module will centralize the control of work orders.  It may not be enough unique functionality to warrant it's own section and may just need to be a part of the manufacturing module, don't know.  The planning function controls WIP and work orders and sets priority for WIP.
+
+=Functionality=
+
