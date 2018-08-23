@@ -1,0 +1,8 @@
+=webERP Links=
+
+* [http://www.weberp.org Main project home page]
+* [https://github.com/webERP-team/webERP Download the latest stable release (main project, not this fork)]
+* [http://www.weberp.org/forum/ Active Community Forum]
+* [http://www.weberp.org/CodingConventions.html Coding Conventions]
+
+=Other Helpful Resources=
