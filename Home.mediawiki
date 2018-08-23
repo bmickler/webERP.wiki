@@ -4,7 +4,7 @@ Welcome to this humble wiki for the Work Routings fork of webERP!  Check out the
 
 The plan of attack will be to build functionality by adding the following functionality, generally in this order:
 
-* [https://github.com/bmickler/webERP/wiki/General-Accounting General Accounting
+* [https://github.com/bmickler/webERP/wiki/General-Accounting General Accounting]
 * [https://github.com/bmickler/webERP/wiki/Human-Resources Human Resources]
 * [https://github.com/bmickler/webERP/wiki/Routing-Management Routing Management]
 * [https://github.com/bmickler/webERP/wiki/Inventory Inventory]
