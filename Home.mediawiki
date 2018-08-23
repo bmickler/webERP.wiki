@@ -28,4 +28,8 @@ Communication should happen primarily through the following:
 
 =Other Considerations=
 
-All of this code shall be compliant with the [http://www.weberp.org/CodingConventions.html webERP coding conventions].  The intent of this project is to develop code which will be rolled back into the main trunk, we don't intend to go rogue here.  webERP is released under the [https://www.gnu.org/licenses/gpl-2.0.html GNU Public License 2.0].
+All of this code shall be compliant with the [http://www.weberp.org/CodingConventions.html webERP coding conventions].  The intent of this project is to develop code which will be rolled back into the main trunk, we don't intend to go rogue here.  
+
+That being said, I would like to implement as much OOP and modern design patterns as possible without breaking the existing code.  It would be good to design with future improvements in mind.  I think a good MVC pattern would make the code much easier to maintain...
+
+webERP is released under the [https://www.gnu.org/licenses/gpl-2.0.html GNU Public License 2.0].
