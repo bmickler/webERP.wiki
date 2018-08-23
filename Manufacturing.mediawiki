@@ -1,3 +1,5 @@
 =Overview=
 
 Lots of manufacturing functionality exists, so this code will build on that.  Most notably, we need to control the creation of work orders differently.  Work order numbers should be automatically generated and will be GL accounts which accumulate cost (raw materials and previously stored components are allocated when the work order is kitted, workers log time while following the router to make the parts, scrap, etc..).
+
+=Functionality=
