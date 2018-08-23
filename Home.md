@@ -1,4 +1,4 @@
-Welcome to this humble wiki for the Work Routings fork of webERP!  Check out the [Project Description](https://github.com/bmickler/webERP/wiki/Project-Description).
+Welcome to this humble wiki for the Work Routings fork of webERP!  Check out the [Project Mission Statement](https://github.com/bmickler/webERP/wiki/Project-Mission-Statement).
 
 The plan of attack will be to build functionality by adding the following modules, generally in this order:
 
