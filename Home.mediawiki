@@ -1,6 +1,6 @@
 =Overview=
 
-Welcome to this humble webERP fork!  Check out the [https://github.com/bmickler/webERP/wiki/Project-Mission-Statement Project Mission Statement].
+Welcome to this webERP fork!  Check out the [https://github.com/bmickler/webERP/wiki/Project-Mission-Statement Project Mission Statement].
 
 The plan of attack will be to build functionality by adding the following functionality, generally in this order:
 
