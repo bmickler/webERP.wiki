@@ -16,7 +16,11 @@ Other functionality may be added after this, but this is more than enough to bit
 
 =Project Management=
 
-Project objectives will be managed in the [https://github.com/bmickler/webERP/projects Projects] tab.
+Project objectives will be managed in the [https://github.com/bmickler/webERP/projects Projects] tab.  That is where you should go to see where we are and how you can help.
+
+=Want to Contribute?=
+
+I'm not really sure how to evaluate requests to contribute quite yet.  Reach out to me and I'll evaluate on a case by case basis.  This may change in the future.
 
 =Other Considerations=
 
