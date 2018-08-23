@@ -12,7 +12,7 @@ The plan of attack will be to build functionality by adding the following functi
 * [https://github.com/bmickler/webERP/wiki/Planning Planning]
 * [https://github.com/bmickler/webERP/wiki/Labor-Recording Labor Recording]
 
-Other functionality may be added after this, but this is more than enough to bite of for now :).
+This will bring webERP closer to parity with other open source ERP projects out there such as Apache OFBiz, Odoo, and Adempier.  Other functionality may be added after this, but this is more than enough to bite of for now :).
 
 =Project Management=
 
