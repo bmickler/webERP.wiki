@@ -4,7 +4,7 @@ Welcome my humble webERP fork!  Check out the [https://github.com/bmickler/webER
 
 The plan of attack will be to 
 
-a) learn the code base through addition of [https://phpdoc.org/ phpDocumentor] [https://docs.phpdoc.org/guides/docblocks.html docblocks] and review compliance with [http://www.weberp.org/CodingConventions.html project coding standards], and then, 
+a) learn the code base through addition of [https://phpdoc.org/ phpDocumentor] [https://docs.phpdoc.org/guides/docblocks.html docblocks] and review compliance with [http://www.weberp.org/CodingConventions.html project coding standards] (see the [https://github.com/bmickler/webERP/tree/phpDocumentorTags phpDocumentorTags branch]) and then, 
 
 b)build functionality by adding the following functionality, generally in this order:
 
